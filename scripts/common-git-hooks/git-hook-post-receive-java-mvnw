@@ -13,7 +13,7 @@ WORK_TREE=$DEPLOY_DIR/releases/$(date +%s)
 
 if [ ! -d $DEPLOY_DIR ]; then
         echo "Creating $DEPLOY_DIR"
-        mkdir $DEPLOY_DIR
+        mkdir -p $DEPLOY_DIR
 fi
 echo "Creating working directory $WORK_TREE"
 mkdir -p $WORK_TREE
