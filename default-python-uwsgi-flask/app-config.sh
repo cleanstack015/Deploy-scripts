@@ -6,4 +6,3 @@ SERVICE_NAME=app-name
 GIT_REPO=git@github.com-loanstreet:loanstreet/app-name.git
 LINKED_DIRS="venv uploads logs tmp/sockets tmp/pids"
 # LINKED_FILES="config/database.yml"
-MIGRATION_COMMAND=""
